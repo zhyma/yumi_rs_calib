@@ -1,0 +1,137 @@
+# ChArUco 的格数、字典和物理尺寸均从 board 配置读取；长度单位为米。
+# ChArUco square counts, dictionary, and physical sizes come from board; lengths are meters.
+board:
+  squares_x: 7
+  squares_y: 5
+  # 5×5 编码族可选 DICT_5X5_50、DICT_5X5_100、DICT_5X5_250、DICT_5X5_1000。
+  # 5x5 choices: DICT_5X5_50, DICT_5X5_100, DICT_5X5_250, DICT_5X5_1000.
+  dictionary: DICT_5X5_1000  # calib.io 的默认 ChArUco 字典。 / calib.io's default ChArUco dictionary.
+  start_id: 23  # 与生成器的 Start ID 一致。 / Match the generator's Start ID.
+  square_length_m: 0.022  # 方格边长 22 mm。 / Checker square length: 22 mm.
+  marker_length_m: 0.016  # Marker 边长 16 mm。 / Marker length: 16 mm.
+  legacy_pattern: false
+robot:
+  # 左臂在前，两臂均为 1,2,7,3,4,5,6。相机采集起点仍用 initial_positions_rad。
+  # Left first, each ordered 1,2,7,3,4,5,6. Camera start remains initial_positions_rad.
+  work_init_rad: [-1.5778, -2.4226, 0.6920, 0.4850, -0.0026, 0.2117, -0.0007,
+                   1.5778, -2.4226, -0.6920, 0.4850, 0.0026, 0.2117, -0.0007]
+  joint_calib_rad: [0.0, -2.2689, 2.3561, 0.5238, 0.0, 0.6997, 0.0,
+                    0.0, -2.2688, -2.3561, 0.5239, 0.0, 0.6990, 0.0]
+  pose_tolerance_rad: 0.003
+  # 拆下板后才设为 false，此时禁用标定。 / Set false only after removing the board. This disables calibration.
+  board_mounted: true
+  # 过渡运动时估计的左腕板包围盒，坐标系为 yumi_link_7_l。
+  # Approximate board envelope in yumi_link_7_l during preset transitions.
+  transition_box:
+    center_m: [0.0, 0.0, 0.21]
+    size_m: [0.18, 0.14, 0.21]
+  # 左夹爪向内闭合。选项 1、2 闭合后卸力，3、4 保持此力。
+  # Close the left gripper inward. Zero effort for 1 and 2, keep this force for 3 and 4.
+  left_gripper:
+    state: close
+    force_n: 5.0
+  base_frame: yumi_base_link
+  arm: left  # 左臂安装板，右臂保持固定。 / Mount the board on the left arm; keep the right arm fixed.
+  end_effector_frames:
+    left: yumi_link_7_l
+    right: yumi_link_7_r
+  joint_states_topic: /yumi/joint_states
+  joint_names:
+    - yumi_joint_1_l
+    - yumi_joint_2_l
+    - yumi_joint_7_l
+    - yumi_joint_3_l
+    - yumi_joint_4_l
+    - yumi_joint_5_l
+    - yumi_joint_6_l
+    - yumi_joint_1_r
+    - yumi_joint_2_r
+    - yumi_joint_7_r
+    - yumi_joint_3_r
+    - yumi_joint_4_r
+    - yumi_joint_5_r
+    - yumi_joint_6_r
+  # 左臂实测值在前，右臂沿用保存目标，按 joint_names 排列。
+  # Measured left arm followed by the saved right arm in joint_names order.
+  initial_positions_rad:
+    - -1.4221017360687256
+    - -1.712597131729126
+    - 1.2394397258758545
+    - 0.15269818902015686
+    - 0.7267048358917236
+    - 1.1190019845962524
+    - -1.1523960828781128
+    - 0.0406009778380394
+    - -2.2915003299713135
+    - -2.324500322341919
+    - 0.5284013748168945
+    - 0.004599451087415218
+    - 0.6579017639160156
+    - -9.920389129547402e-05
+  planned_positions_rad: []
+  fixed_arm:
+    side: right
+    joint_names: [yumi_joint_1_r, yumi_joint_2_r, yumi_joint_7_r, yumi_joint_3_r, yumi_joint_4_r, yumi_joint_5_r, yumi_joint_6_r]
+    # 右臂仅在初始化时移动一次到此目标；采样时不更新或检测右臂姿态。
+    # Move the right arm to this target once at startup; do not update or monitor its pose during collection.
+    positions_rad:
+      - 0.0406009778380394
+      - -2.2915003299713135
+      - -2.324500322341919
+      - 0.5284013748168945
+      - 0.004599451087415218
+      - 0.6579017639160156
+      - -0.00009920389129547402
+    reference:
+      topic: /yumi/joint_states
+      publisher: /yumi/joint_state_broadcaster
+      source_stamp_ns: 1797038522531708409
+      captured_at_utc: '2026-12-12T01:22:02.532467+00:00'
+      sample_count: 30
+      sample_window_s: 0.620978982
+      max_joint_span_rad: 0.000004793517291545868
+  initialization:
+    trajectory_action: /yumi/joint_traj_pos_controller_both/follow_joint_trajectory
+    move_duration_s: 8.0
+    server_timeout_s: 5.0
+    feedback_timeout_s: 5.0
+camera:
+  name: chest_cam
+  # auto 按相机选择最新通过检查的内参，也可指定文件或 camera_info。
+  # auto selects the latest passing intrinsics, or specify a file or camera_info.
+  intrinsics: auto
+  image_topic: /chest_cam/color/image_raw
+  camera_info_topic: /chest_cam/color/camera_info
+  optical_frame: chest_cam_color_optical_frame
+collection:
+  frames_per_pose: 10
+  max_corner_jitter_px: 0.45
+  intrinsic_views: 40
+  extrinsic_views: 35
+  extrinsic_tilt_deg: [15, 45]
+  # 上次外参第 4 个姿态的左臂目标，按 1,2,7,3,4,5,6 排列。仅替换外参采样点。
+  # Left target of the former fourth extrinsic view in 1,2,7,3,4,5,6 order. Extrinsic views only.
+  extrinsic_avoid_left_rad: [-1.35971630, -1.74118671, 1.15405149, 0.02039252, 0.65528279, 1.27701682, -0.82864469]
+  # 在原等待时间上额外留出振动衰减时间。
+  # Add settling time for board vibration before captures.
+  post_stop_delay_s: 2.0
+  sync_slop_s: 0.05
+  max_age_s: 0.5
+  settle_window_s: 0.5
+  max_joint_gap_s: 0.1
+  max_joint_span_rad: 0.003
+  max_joint_speed_rad_s: 0.01
+  min_charuco_corners: 8
+  max_pnp_rms_px: 1.5
+intrinsic_solver:
+  min_views: 20
+  max_holdout_rms_px: 0.8
+  min_coverage_xy: [0.30, 0.30]
+solver:
+  min_samples: 10
+  min_rotation_span_deg: 5.0
+  min_axis_ratio: 0.05
+  robust_loss_scale_px: 1.0
+  max_result_rms_px: 2.0
+  max_closure_translation_m: 0.01
+  max_closure_rotation_deg: 2.0

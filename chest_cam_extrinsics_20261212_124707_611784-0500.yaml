@@ -1,0 +1,418 @@
+T_base_camera:
+- - 0.0008983519396588424
+  - -0.3780685445041245
+  - 0.925777170068654
+  - -0.08597171172928547
+- - -0.9993319664211531
+  - 0.033483980850760126
+  - 0.014643903687798943
+  - 0.01191294813127501
+- - -0.036535104387754425
+  - -0.9251718752118003
+  - -0.3777859016221451
+  - 0.23742818236505364
+- - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+T_ee_board:
+- - -0.0007302632293958444
+  - -0.9999247670812103
+  - -0.012244463777706716
+  - 0.04429608261457854
+- - 0.02063432012094568
+  - -0.01225692742832063
+  - 0.999711954796562
+  - -0.010668708179322424
+- - -0.9997868230521757
+  - 0.0004773966952768549
+  - 0.020641718524221975
+  - 0.282818510920036
+- - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+quality_passed: false
+rejection_reasons:
+- Incomplete return check
+training_samples: 32
+held_out_samples: 8
+training_rms_px: 0.4936170046477171
+pose_diversity:
+  max_rotation_from_first_deg: 41.26651315775595
+  rotation_axis_ratio: 0.634602960678599
+normalized_jacobian_singular_values:
+- 2.5233176314241423
+- 2.005712274319064
+- 1.0108494638094785
+- 0.5575442092492632
+- 0.3984143071651142
+- 0.20656281161298887
+- 0.16999691515086127
+- 0.13924797134541814
+- 0.11243310268839625
+- 0.09325238891154947
+- 0.060637413527201665
+- 0.05107846240387685
+optimizer_message: '`ftol` termination condition is satisfied.'
+per_sample:
+- sample_id: 1463c37df3da41efbf80325ab4e6a649
+  held_out: false
+  reprojection_rms_px: 0.27186937823183405
+  closure_translation_m: 0.000846758860858776
+  closure_rotation_deg: 0.32295642020386056
+  all_points_in_front: true
+- sample_id: 176787dd930e4e6fa21c449a89bce800
+  held_out: false
+  reprojection_rms_px: 0.7674978142439577
+  closure_translation_m: 0.0015192482954128758
+  closure_rotation_deg: 0.2957408489366844
+  all_points_in_front: true
+- sample_id: 2878a1a7e8b94983bd0876122844d6fb
+  held_out: false
+  reprojection_rms_px: 0.5318002466171835
+  closure_translation_m: 0.0011048636919065696
+  closure_rotation_deg: 0.32295254416978175
+  all_points_in_front: true
+- sample_id: 870d766da76345f38f417b04126ff1f5
+  held_out: false
+  reprojection_rms_px: 0.3386726032460205
+  closure_translation_m: 0.00100156963962819
+  closure_rotation_deg: 0.1941076754993655
+  all_points_in_front: true
+- sample_id: 8a3763db6acc4ff8b6211831b5066b11
+  held_out: true
+  reprojection_rms_px: 1.075060428227061
+  closure_translation_m: 0.001151479700860348
+  closure_rotation_deg: 0.22518173040074824
+  all_points_in_front: true
+- sample_id: bf33dc34a1d34b148193dc8c98d76237
+  held_out: false
+  reprojection_rms_px: 0.24552215443428407
+  closure_translation_m: 0.0008534572491057035
+  closure_rotation_deg: 0.12112194439151144
+  all_points_in_front: true
+- sample_id: 32e08415ab1e4bbf87ca8170055fbe59
+  held_out: false
+  reprojection_rms_px: 0.40469497140484845
+  closure_translation_m: 0.0011879262600355863
+  closure_rotation_deg: 0.2209386962316171
+  all_points_in_front: true
+- sample_id: 5e9ba8f51b58454b97427ad07c087cca
+  held_out: false
+  reprojection_rms_px: 0.2451329342553781
+  closure_translation_m: 0.0017262715027300767
+  closure_rotation_deg: 0.2552786928728559
+  all_points_in_front: true
+- sample_id: 6ec798f0ec2c4c35a3b43488c2f5e36f
+  held_out: false
+  reprojection_rms_px: 0.5614023906074497
+  closure_translation_m: 0.0020227727126364116
+  closure_rotation_deg: 0.10357180187199834
+  all_points_in_front: true
+- sample_id: cd770f4a0f904c09a9c22ef6ce1f3518
+  held_out: true
+  reprojection_rms_px: 0.786540920489639
+  closure_translation_m: 0.002449758928199671
+  closure_rotation_deg: 0.28424375596366924
+  all_points_in_front: true
+- sample_id: 2264513f38a5464a85f98ace017cb64d
+  held_out: false
+  reprojection_rms_px: 0.4230444721699056
+  closure_translation_m: 0.0021319362531889304
+  closure_rotation_deg: 0.1552024600679527
+  all_points_in_front: true
+- sample_id: 625a8408f8e041469c445f1622e5223d
+  held_out: false
+  reprojection_rms_px: 0.4489579264512401
+  closure_translation_m: 0.0013849872842809263
+  closure_rotation_deg: 0.15977911628782898
+  all_points_in_front: true
+- sample_id: 8e44968958084d40a37683313ce43e15
+  held_out: false
+  reprojection_rms_px: 0.39751704730235876
+  closure_translation_m: 0.0010046089091913803
+  closure_rotation_deg: 0.2921858557674678
+  all_points_in_front: true
+- sample_id: 7ef48ffe67794f8f973f02c5b0c6c64c
+  held_out: false
+  reprojection_rms_px: 0.38789352368197655
+  closure_translation_m: 0.0020617689459022726
+  closure_rotation_deg: 0.2083419949154398
+  all_points_in_front: true
+- sample_id: d66beed7f8484286b752220488931d06
+  held_out: true
+  reprojection_rms_px: 0.3518444662038879
+  closure_translation_m: 0.0016053020063711311
+  closure_rotation_deg: 0.31165415787548556
+  all_points_in_front: true
+- sample_id: 28b5b9fe31124e4b8d9659b8f5c96bb1
+  held_out: false
+  reprojection_rms_px: 0.7572300052736731
+  closure_translation_m: 0.0010100719906125436
+  closure_rotation_deg: 0.20313141795313433
+  all_points_in_front: true
+- sample_id: 8e8ff58871a644238506d5687f760707
+  held_out: false
+  reprojection_rms_px: 0.3973093627085344
+  closure_translation_m: 0.0012575923039994392
+  closure_rotation_deg: 0.2791075416310908
+  all_points_in_front: true
+- sample_id: f7b33f05f4af4aa9aac179fc577dc153
+  held_out: false
+  reprojection_rms_px: 0.42384653326418076
+  closure_translation_m: 0.0006106996722955088
+  closure_rotation_deg: 0.25469431301473877
+  all_points_in_front: true
+- sample_id: 5e57ddda8cbe4a3e9581c272fa4cfafb
+  held_out: false
+  reprojection_rms_px: 0.5193415734732213
+  closure_translation_m: 0.0003759128820144545
+  closure_rotation_deg: 0.2688794314856115
+  all_points_in_front: true
+- sample_id: 583cb7c681224c73a68440d7ddfe86fc
+  held_out: true
+  reprojection_rms_px: 0.451786047249018
+  closure_translation_m: 0.0006955447823087273
+  closure_rotation_deg: 0.32887894757231484
+  all_points_in_front: true
+- sample_id: f00db7328360418f830584c3b16bc195
+  held_out: false
+  reprojection_rms_px: 0.3890729084113211
+  closure_translation_m: 0.0002971848497707332
+  closure_rotation_deg: 0.38799920062478405
+  all_points_in_front: true
+- sample_id: 8789f8f4fedf49ba9169ff432e27a168
+  held_out: false
+  reprojection_rms_px: 0.3809303928528869
+  closure_translation_m: 0.0008462101959942264
+  closure_rotation_deg: 0.3295388771949271
+  all_points_in_front: true
+- sample_id: e95f0c953d7143dfa233d9e516882c0c
+  held_out: false
+  reprojection_rms_px: 0.3704946004825281
+  closure_translation_m: 0.00019272563656737548
+  closure_rotation_deg: 0.6782144833882515
+  all_points_in_front: true
+- sample_id: 742b5e85c05c4f64b66ef8d4e2fa16af
+  held_out: false
+  reprojection_rms_px: 0.44982986157400856
+  closure_translation_m: 0.000505886851848721
+  closure_rotation_deg: 0.35031460128633757
+  all_points_in_front: true
+- sample_id: 63b27ff977724a2e9086276f30b5dc12
+  held_out: true
+  reprojection_rms_px: 0.5835850006047812
+  closure_translation_m: 0.00036753918462436517
+  closure_rotation_deg: 0.3188886109533463
+  all_points_in_front: true
+- sample_id: a57fc72597f648d38cdba2dc412faee8
+  held_out: false
+  reprojection_rms_px: 1.170646671079867
+  closure_translation_m: 0.0006978318072440176
+  closure_rotation_deg: 0.3317796969608594
+  all_points_in_front: true
+- sample_id: 88497b0bba07412898325b1d92c81d36
+  held_out: false
+  reprojection_rms_px: 0.5679856575444732
+  closure_translation_m: 0.0007490570499486907
+  closure_rotation_deg: 0.38230033065955366
+  all_points_in_front: true
+- sample_id: edffa7beca8046abbc51978a23466e7a
+  held_out: false
+  reprojection_rms_px: 0.496702406438044
+  closure_translation_m: 0.0010866939131656702
+  closure_rotation_deg: 0.3354872300061953
+  all_points_in_front: true
+- sample_id: 9d46269316b34447ae6e7e75174006b3
+  held_out: false
+  reprojection_rms_px: 0.2961503951575558
+  closure_translation_m: 0.0011736771763973777
+  closure_rotation_deg: 0.22260055114496208
+  all_points_in_front: true
+- sample_id: c437617cce8a48319418c3426ed0f973
+  held_out: true
+  reprojection_rms_px: 0.7861328879498439
+  closure_translation_m: 0.0007295895371392839
+  closure_rotation_deg: 0.371456721790846
+  all_points_in_front: true
+- sample_id: 1c8a5b7608c548e7ad039017dd6ffffa
+  held_out: false
+  reprojection_rms_px: 0.3760166455268071
+  closure_translation_m: 0.001077982897961103
+  closure_rotation_deg: 0.0680491161094645
+  all_points_in_front: true
+- sample_id: 639ba151ada144a0ab874b6a294925e5
+  held_out: false
+  reprojection_rms_px: 0.35715497250453826
+  closure_translation_m: 0.0013927173174780479
+  closure_rotation_deg: 0.15953858397586929
+  all_points_in_front: true
+- sample_id: 4ea48400ff4b43e0adfefa9903196b93
+  held_out: false
+  reprojection_rms_px: 0.658948387775829
+  closure_translation_m: 0.0013330534298225296
+  closure_rotation_deg: 0.31748194684303227
+  all_points_in_front: true
+- sample_id: 7e4817635add429786270a8d37cd49bd
+  held_out: false
+  reprojection_rms_px: 0.3347455729039297
+  closure_translation_m: 0.001016086880531924
+  closure_rotation_deg: 0.18258233144459088
+  all_points_in_front: true
+- sample_id: 19038a46ff984c4590325852e149b8e4
+  held_out: true
+  reprojection_rms_px: 0.4490664180722148
+  closure_translation_m: 0.0019948535404130567
+  closure_rotation_deg: 0.20736356721376495
+  all_points_in_front: true
+- sample_id: 52af01d08fa143c1b1744ce636ed0fd0
+  held_out: false
+  reprojection_rms_px: 0.3038679773034839
+  closure_translation_m: 0.0016768546550648682
+  closure_rotation_deg: 0.32427262290549214
+  all_points_in_front: true
+- sample_id: b723fc2b75254a69b1602eb82ea168a9
+  held_out: false
+  reprojection_rms_px: 0.4951271285499115
+  closure_translation_m: 0.000984120525411225
+  closure_rotation_deg: 0.36157393208780386
+  all_points_in_front: true
+- sample_id: b7ecd91b4a8b4cb4826cfb1c3a266c7f
+  held_out: false
+  reprojection_rms_px: 0.6436729657425863
+  closure_translation_m: 0.0009916519041175016
+  closure_rotation_deg: 0.41481951562162767
+  all_points_in_front: true
+- sample_id: ecfdfc2ca40b40a79de3f0a522cb7607
+  held_out: false
+  reprojection_rms_px: 0.19253333241262274
+  closure_translation_m: 0.00029115083902552603
+  closure_rotation_deg: 0.15206372741658694
+  all_points_in_front: true
+- sample_id: dc7881375c0d46f7a402efb385cec997
+  held_out: true
+  reprojection_rms_px: 0.2660602994815481
+  closure_translation_m: 0.0008958357190891211
+  closure_rotation_deg: 0.16611834998399844
+  all_points_in_front: true
+schema_version: 1
+parameter_type: extrinsics
+camera_name: chest_cam
+intrinsics_source: /home/terry/ros2_ws/src/yumi_camera_calibration/chest_cam_intrinsics_20261212_124054_688737-0500.yaml
+camera_matrix:
+- - 914.5544647065406
+  - 0.0
+  - 631.7879529869903
+- - 0.0
+  - 914.7420904410866
+  - 357.5303180913656
+- - 0.0
+  - 0.0
+  - 1.0
+distortion:
+- 0.09759283469415195
+- -0.08106286642070293
+- 0.0
+- 0.0
+- 0.0
+image_size_wh:
+- 1280
+- 720
+distortion_model: plumb_bob
+session: /home/terry/ros2_ws/src/yumi_camera_calibration/data/intrinsics_20261212_123457_402703-0500
+base_frame: yumi_base_link
+camera_frame: chest_cam_color_optical_frame
+end_effector_frame: yumi_link_7_l
+convention: T_A_B maps B into A, meters, rotation matrices
+opencv_version: 4.6.0
+T_world_base:
+- - 1.0
+  - 0.0
+  - 0.0
+  - 0.0
+- - 0.0
+  - 1.0
+  - 0.0
+  - 0.0
+- - 0.0
+  - 0.0
+  - 1.0
+  - 0.1
+- - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+T_world_camera:
+- - 0.0008983519396588424
+  - -0.3780685445041245
+  - 0.925777170068654
+  - -0.08597171172928547
+- - -0.9993319664211531
+  - 0.033483980850760126
+  - 0.014643903687798943
+  - 0.01191294813127501
+- - -0.036535104387754425
+  - -0.9251718752118003
+  - -0.3777859016221451
+  - 0.3374281823650537
+- - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+holdout_max_rms_px: 1.075060428227061
+offline_quality_passed: true
+status: provisional_missing_return_check
+method: Recompute PnP with new K and D on 40 burst-averaged observations from the
+  intrinsics session. Fit camera and board mount on 32 poses. Withhold every fifth
+  pose for both intrinsics and extrinsics. Evaluate 3 new poses separately.
+holdout_summary:
+  views: 8
+  rms_px: 0.6454970764921495
+  max_rms_px: 1.075060428227061
+  closure_translation_median_mm: 1.0236577099747346
+  closure_translation_max_mm: 2.449758928199671
+  closure_rotation_median_deg: 0.2979489569195774
+  closure_rotation_max_deg: 0.371456721790846
+all_40_summary:
+  views: 40
+  rms_px: 0.5275030738999348
+  max_rms_px: 1.170646671079867
+  closure_translation_median_mm: 1.0130794355722337
+  closure_translation_max_mm: 2.449758928199671
+  closure_rotation_median_deg: 0.28167564879738005
+  closure_rotation_max_deg: 0.6782144833882515
+external_session: /home/terry/ros2_ws/src/yumi_camera_calibration/data/extrinsics_20261212_124315_902071-0500
+external_checks:
+- sample_id: cafbe4e4ed4943338341a511ba937e85
+  held_out: true
+  reprojection_rms_px: 0.24731691423317706
+  closure_translation_m: 0.0008952304423636283
+  closure_rotation_deg: 0.3385804237674351
+  all_points_in_front: true
+- sample_id: a955736720cf4fcf93ae98b25f5362e1
+  held_out: true
+  reprojection_rms_px: 0.2482545846531217
+  closure_translation_m: 0.00042415803310768386
+  closure_rotation_deg: 0.31779978673087966
+  all_points_in_front: true
+- sample_id: 13f560f5ad6341da9e7833444beff8b4
+  held_out: true
+  reprojection_rms_px: 0.5607521519335114
+  closure_translation_m: 0.0009555577827226171
+  closure_rotation_deg: 0.13852777327940943
+  all_points_in_front: true
+external_summary:
+  views: 3
+  rms_px: 0.38176736841746023
+  max_rms_px: 0.5607521519335114
+  closure_translation_median_mm: 0.8952304423636283
+  closure_translation_max_mm: 0.955557782722617
+  closure_rotation_median_deg: 0.31779978673087966
+  closure_rotation_max_deg: 0.3385804237674351
+live_acquisition: Stopped before recording pose 4 because left-arm feedback failed
+  the stationarity test. No return motion commanded.
+last_frame_redetection_difference:
+  translation_mm: 0.034662390438685985
+  rotation_deg: 0.0034569761531133393
+return_checks: []
